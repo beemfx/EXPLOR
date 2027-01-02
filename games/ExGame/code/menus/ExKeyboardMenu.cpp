@@ -1,4 +1,4 @@
-// (c) 2016 Beem Media. All Rights Reserved.
+// (c) 2016 Beem Media.
 
 #include "ExKeyboardMenu.h"
 #include "ExMenu.h"

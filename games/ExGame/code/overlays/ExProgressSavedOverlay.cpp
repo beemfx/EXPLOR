@@ -1,4 +1,4 @@
-// (c) 2021 Beem Media. All Rights Reserved.
+// (c) 2021 Beem Media.
 
 #include "ExMenu.h"
 #include "ExClient.h"

@@ -1,4 +1,4 @@
-// (c) 2020 Beem Media. All Rights Reserved.
+// (c) 2020 Beem Media.
 
 #include "ExSaveMgr.h"
 #include "EGClient.h"

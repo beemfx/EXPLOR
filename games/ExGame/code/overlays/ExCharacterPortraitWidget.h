@@ -1,4 +1,4 @@
-// (c) 2016 Beem Media. All rights reserved.
+// (c) 2016 Beem Media.
 
 #pragma once
 
